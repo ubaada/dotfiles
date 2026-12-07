@@ -20,3 +20,9 @@
 - `Space e` toggles the file sidebar (Neo-tree)
 - `Space gp` previews a git hunk, `Space gb` shows line blame (gitsigns)
 - plugins managed and version-pinned by lazy.nvim
+
+## Kemapper
+
+- Maps Caps Lock to Escape.
+
+[Source](https://github.com/houmain/keymapper)
